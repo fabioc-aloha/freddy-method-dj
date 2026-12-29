@@ -60,6 +60,10 @@ profile.
 6. **Verdicts compound.** Love, fine, or skip after each set,
    recorded in the taste profile. The tenth set is smarter than
    the first because the first nine were graded.
+7. **Every set gets a cover.** Artwork generated in house for
+   the set's context and mood, approved by the owner as a
+   rendered image, and applied per service (no connector can
+   upload covers). Procedure: [skills/cover-art.md](skills/cover-art.md).
 
 ## The skills
 

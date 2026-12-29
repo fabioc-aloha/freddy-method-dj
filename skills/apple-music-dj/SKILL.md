@@ -38,6 +38,17 @@ DJ skill, and this skill moves it faithfully.
   Retry when the device is confirmed awake, and say that is what
   happened.
 
+## Cover art
+
+- Mirror the source set's cover too. If the Spotify set has an
+  approved Freddy Method cover, reuse the same image file; if
+  not, generate one under the shared procedure:
+  [cover-art.md](../cover-art.md).
+- Apply it in the Music app on the owner's device (open the
+  playlist, Edit, tap the artwork area, pick the image), and
+  verify on the playlist page after it syncs. The mirror is not
+  complete until the cover matches.
+
 ## Why it is slow, honestly
 
 Track-by-track matching with a verification pass per playlist

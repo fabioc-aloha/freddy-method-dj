@@ -72,3 +72,14 @@ DJ; YouTube builds are Freddy Method VJ.
 - If the owner asks for a Spotify twin (or the reverse), build
   it under the DJ skill's rules and cross-link both playlists in
   both draft files.
+
+## Cover art
+
+- A YouTube playlist displays the thumbnail of one of its
+  videos, so the opener is also a cover decision: prefer an
+  opener whose official thumbnail is strong at small sizes.
+- Generate a cover image for the set anyway (square, matched to
+  the set's mood, no likenesses, logos, or text; owner approves
+  the render). It serves the owner's own uploads as a custom
+  thumbnail and any sharing collateral. Full procedure:
+  [cover-art.md](../cover-art.md).

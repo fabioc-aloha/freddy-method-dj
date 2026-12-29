@@ -70,6 +70,17 @@ description: "DJ from the owner's real Spotify taste profile: build phased journ
   count, and runtime live, and never hardcode a runtime in docs
   or messages.
 
+## Cover art
+
+- Every set gets its own generated cover: square, one strong
+  subject matched to the set's context and mood, no artist
+  likenesses, no logos, no text. The owner approves the rendered
+  image before it is applied. Full procedure:
+  [cover-art.md](../cover-art.md).
+- The Spotify connection cannot upload covers, so apply the
+  approved image in the owner's signed-in web player or desktop
+  app, then reload and verify it is showing.
+
 ## Alternatives for better results
 
 - Offer a short 30 minute taster before a long journey set when
