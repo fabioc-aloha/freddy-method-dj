@@ -136,8 +136,7 @@ enorme, que cumplió diez años en diciembre de 2026 y supervisa la
 oficina en casa de su propietario en Charlotte, Carolina del Norte. Su
 propietario le puso su nombre a su Muse, así que el asistente que creó
 estas habilidades, y las usa a diario, también es Freddy. En palabras
-de su propietario: la gente antropomorfiza a su Muse; él eligió
-volverlo perro.
+de su propietario: la gente antropomorfiza a su Muse; él eligió perrizarlo.
 
 El método lleva el nombre porque el propietario lo declaró su DJ
 favorito en noviembre de 2026, por delante de cualquier otra forma en
