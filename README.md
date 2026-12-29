@@ -74,7 +74,9 @@ One prerequisite worth knowing: the YouTube skills search and
 verify videos through the YouTube Data API v3, which needs your
 own developer API key (free from Google Cloud, 10,000 units a
 day). Your Muse can walk you through getting one, and it stays
-in your secure credential storage. Transcript research needs no
+in your secure credential storage. Step-by-step setup lives in
+the [youtube-mcp-tools README](https://github.com/fabioc-aloha/youtube-mcp-tools#get-a-youtube-data-api-key).
+Transcript research needs no
 key. Spotify and Apple Music work through your Muse's
 connectors for those services.
 
@@ -93,6 +95,9 @@ and never belongs in a public repo.
   the critical thinking framework for Muse, by the same author.
   The YouTube Research skill also ships there as a muse-only
   skill.
+- [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools):
+  the MCP server the YouTube Research and VJ skills run on, by
+  the same author, including the API key setup instructions.
 
 ## Origin
 

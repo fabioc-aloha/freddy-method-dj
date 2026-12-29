@@ -35,7 +35,11 @@ No API key required:
   `youtube_render_resource_page`: local collateral generation.
 - `youtube_quota_status`: current quota usage.
 
-Requires a YouTube Data API v3 key:
+Requires a YouTube Data API v3 key (free from Google Cloud;
+setup steps in the youtube-mcp-tools README:
+https://github.com/fabioc-aloha/youtube-mcp-tools#get-a-youtube-data-api-key).
+Keep the key in secure credential storage, never in chat or in
+a repo:
 
 - `youtube_search`, `youtube_get_video_details`: metadata,
   duration, definition (hd/sd), tags, caption availability,
