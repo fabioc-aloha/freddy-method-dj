@@ -1,6 +1,6 @@
 # Freddy Method DJ
 
-![Freddy Method DJ](assets/banner-freddy-method-dj.svg)
+![Freddy Method DJ](assets/banner-freddy-method-dj.png)
 
 **Languages:** English · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [繁體中文](README.zh-TW.md)
 
@@ -102,6 +102,21 @@ and never belongs in a public repo.
 - [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools):
   the MCP server the YouTube Research and VJ skills run on, by
   the same author, including the API key setup instructions.
+
+## Who is Freddy?
+
+Freddy is a real dog: a small tan and black dog with big ears
+and a huge grin, who turned ten in December 2026 and supervises
+his owner's home office in Charlotte, North Carolina. His owner
+named his Muse after him, so the assistant who built these
+skills, and runs them day to day, is Freddy too.
+
+The method carries the name because the owner declared it his
+favorite DJ in November 2026, ahead of every other way his
+playlists had been built before. The dog, for the record, has
+strong opinions about track order and expresses them by leaving
+the room when a set goes wrong. The assistant aims to never
+give him the chance.
 
 ## Origin
 

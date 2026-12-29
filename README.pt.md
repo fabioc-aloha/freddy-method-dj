@@ -1,6 +1,6 @@
 # Freddy Method DJ
 
-![Freddy Method DJ](assets/banner-freddy-method-dj.svg)
+![Freddy Method DJ](assets/banner-freddy-method-dj.png)
 
 **Languages:** English · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [繁體中文](README.zh-TW.md)
 
