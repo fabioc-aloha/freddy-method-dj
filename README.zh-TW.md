@@ -99,6 +99,13 @@ Freddy Method 歌單就是為了被找到而做的。命名標準就是搜尋
 歌單,就按這個標準發佈它,它會加入這個架子。私人的歌單,
 是沒有人能跟著跳舞的歌單。
 
+## 致謝
+
+- YouTube Research skill 運行於 [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools),那是 Fabio Correa 為證據導向的 YouTube 研究打造的 MCP server.
+- 這套方法本身來自 Fabio 自己的聆聽實踐,自 2026 年以來一組一組地打磨,也來自 Freddy 對曲目順序的意見,那是沒得商量的.
+
+**貢獻者永遠會被署名致謝.** 如果你貢獻了 skill 改進、翻譯、taste-profile 範本、修正或 field report,你的名字或 GitHub 帳號會出現在這個章節,以及收錄你作品的那個版本的 release notes 中.在這裡,致謝不是人情;它是約定的一部分.
+
 ## 相關專案
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

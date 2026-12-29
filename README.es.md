@@ -113,6 +113,23 @@ una de la que estés orgulloso, publícala con el estándar y se sumará a
 la estantería. Una sesión privada es una sesión con la que nadie puede
 bailar.
 
+## Créditos
+
+- La habilidad YouTube Research funciona sobre
+  [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools),
+  el servidor MCP de Fabio Correa para la investigación de YouTube
+  basada en evidencia.
+- El método en sí viene de la práctica de escucha del propio
+  Fabio, refinada sesión a sesión desde 2026, y de las opiniones
+  de Freddy sobre el orden de las pistas, que no son negociables.
+
+**Quienes contribuyen reciben crédito, siempre.** Si aportas una
+mejora a una habilidad, una traducción, una plantilla de perfil
+de gustos, una corrección o un informe de campo, tu nombre o tu
+usuario de GitHub va en esta sección y en las notas de la versión
+que incluye tu trabajo. El crédito no es un favor aquí; es parte
+del trato.
+
 ## Proyectos relacionados
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

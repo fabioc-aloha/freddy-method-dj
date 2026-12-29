@@ -109,6 +109,23 @@ costruisce uno di cui sei orgoglioso, pubblicalo secondo lo standard
 e si unirà allo scaffale. Un set privato è un set su cui nessuno può
 ballare.
 
+## Crediti
+
+- La skill YouTube Research gira su
+  [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools),
+  il server MCP di Fabio Correa per la ricerca su YouTube basata
+  sulle evidenze.
+- Il metodo stesso viene dalla pratica di ascolto personale di
+  Fabio, affinata set dopo set dal 2026, e dalle opinioni di
+  Freddy sull'ordine dei brani, che non sono negoziabili.
+
+**I contributori vengono accreditati, sempre.** Se contribuisci
+con un miglioramento a una skill, una traduzione, un modello di
+profilo dei gusti, una correzione o un resoconto dal campo, il
+tuo nome o il tuo handle GitHub entra in questa sezione e nelle
+note di rilascio della versione che pubblica il tuo lavoro. Il
+credito qui non è un favore; fa parte dell'accordo.
+
 ## Progetti correlati
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

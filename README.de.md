@@ -110,6 +110,24 @@ baut, auf das du stolz bist, veröffentliche es unter dem Standard,
 und es gesellt sich ins Regal. Ein privates Set ist ein Set, zu
 dem niemand tanzen kann.
 
+## Credits
+
+- Der YouTube-Research-Skill läuft auf
+  [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools),
+  Fabio Correas MCP-Server für evidenzbasierte
+  YouTube-Recherche.
+- Die Methode selbst stammt aus Fabios eigener Hörpraxis, Set
+  für Set verfeinert seit 2026, und aus Freddys Meinungen zur
+  Trackreihenfolge, die nicht verhandelbar sind.
+
+**Mitwirkende werden immer genannt.** Wenn du eine
+Skill-Verbesserung, eine Übersetzung, eine Vorlage für ein
+Geschmacksprofil, einen Fix oder einen Feldbericht beiträgst,
+steht dein Name oder dein GitHub-Handle in diesem Abschnitt
+und in den Release Notes der Version, die deine Arbeit
+ausliefert. Nennung ist hier keine Gefälligkeit; sie ist Teil
+des Deals.
+
 ## Verwandte Projekte
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

@@ -110,6 +110,23 @@ Freddy Method 세트는 사람들이 찾을 수 있도록 만들어졌습니다.
 그러면 그 세트도 선반에 합류합니다. 비공개 세트는 아무도
 춤출 수 없는 세트입니다.
 
+## 크레딧
+
+- YouTube Research 스킬은
+  [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools)
+  위에서 작동합니다. Fabio Correa 가 만든, 증거 우선
+  YouTube 리서치를 위한 MCP 서버입니다.
+- 방법 자체는 Fabio 본인의 듣기 실천에서 나왔고, 2026년부터
+  세트를 거듭하며 다듬어졌습니다. 그리고 Freddy 의 트랙
+  순서에 대한 의견에서도 나왔는데, 이 의견은 협상 대상이
+  아닙니다.
+
+**기여자는 항상 이름을 올립니다.** 스킬 개선, 번역, 취향
+프로필 템플릿, 수정, 현장 보고 중 어느 것을 기여하든, 당신의
+이름이나 GitHub 핸들이 이 섹션과 당신의 작업이 실리는 버전의
+릴리스 노트에 들어갑니다. 이름을 올리는 것은 여기서 호의가
+아닙니다. 약속의 일부입니다.
+
 ## 관련 프로젝트
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

@@ -109,6 +109,13 @@ Freddy Method सेट खोजे जाने के लिए बनाए 
 वह शेल्फ़ में शामिल हो जाएगा. निजी सेट वह सेट है, जिस पर कोई
 नाच नहीं सकता.
 
+## श्रेय
+
+- YouTube Research skill [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools) पर चलता है, Fabio Correa का वह MCP server जो साक्ष्य-आधारित YouTube research के लिए बना है.
+- यह विधि स्वयं Fabio की अपनी सुनने की practice से आई है, जो 2026 से set दर set परिष्कृत होती रही है, और Freddy की track-order रायों से, जिन पर कोई समझौता नहीं होता.
+
+**योगदानकर्ताओं को हमेशा श्रेय दिया जाता है.** यदि आप कोई skill सुधार, अनुवाद, taste-profile template, सुधार या field report योगदान करते हैं, तो आपका नाम या GitHub handle इस अनुभाग में और उस version के release notes में आएगा जिसमें आपका काम शामिल होगा. श्रेय यहाँ कोई एहसान नहीं है; यह सौदे का हिस्सा है.
+
 ## संबंधित परियोजनाएँ
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

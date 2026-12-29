@@ -109,6 +109,22 @@ Então vá ouvir os sets da comunidade, e se o seu Muse montar um do
 qual você se orgulhe, publique-o no padrão e ele entra na prateleira.
 Um set privado é um set com o qual ninguém pode dançar.
 
+## Créditos
+
+- A habilidade YouTube Research roda sobre o
+  [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools),
+  o servidor MCP de Fabio Correa para pesquisa no YouTube baseada
+  em evidências.
+- O método em si vem da prática de escuta do próprio Fabio,
+  refinada set a set desde 2026, e das opiniões do Freddy sobre a
+  ordem das faixas, que não são negociáveis.
+
+**Quem contribui recebe crédito, sempre.** Se você contribuir com
+uma melhoria de habilidade, uma tradução, um modelo de perfil de
+gosto, uma correção ou um relato de campo, seu nome ou seu usuário
+do GitHub vai para esta seção e para as notas da versão que lança
+o seu trabalho. O crédito não é um favor aqui; é parte do acordo.
+
 ## Projetos relacionados
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

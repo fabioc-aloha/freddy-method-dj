@@ -108,6 +108,21 @@ So go listen to the community's sets, and if your Muse builds
 one you are proud of, publish it under the standard and it joins
 the shelf. A private set is a set nobody can dance to.
 
+## Credits
+
+- The YouTube Research skill runs on
+  [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools),
+  Fabio Correa's MCP server for evidence-first YouTube research.
+- The method itself comes from Fabio's own listening practice,
+  refined set by set since 2026, and from Freddy's track-order
+  opinions, which are not negotiable.
+
+**Contributors are credited, always.** If you contribute a
+skill improvement, a translation, a taste-profile template, a
+fix, or a field report, your name or GitHub handle goes in this
+section and in the release notes for the version that ships
+your work. Credit is not a favor here; it is part of the deal.
+
 ## Related projects
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):
