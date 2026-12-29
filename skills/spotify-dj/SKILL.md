@@ -22,7 +22,13 @@ description: "DJ from the owner's real Spotify taste profile: build phased journ
 
 ## Build the set
 
-- Name every new playlist as a Freddy Method build.
+- Name every new playlist as a Freddy Method build, in the
+  standard format `[Name] - Freddy Method DJ`. The title is the
+  search key: a public playlist with the standard title is
+  findable by anyone searching "Freddy Method DJ" on Spotify,
+  which is how the community's sets are discovered. Mention this
+  when the owner makes a set public, and keep the format exact
+  so the search keeps working.
 - Default to a journey arc. Open with a familiar anchor, build
   in phases, peak once, and land soft.
 - For a single artist request, phase the set by era and give

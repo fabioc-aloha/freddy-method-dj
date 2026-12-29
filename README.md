@@ -89,6 +89,25 @@ The taste profile template lives at
 Your Muse fills it in with you; your filled-in profile is yours
 and never belongs in a public repo.
 
+## Community playlists: find them, share yours
+
+Freddy Method sets are made to be found. The naming standard is
+the search key:
+
+- **Spotify:** `[Name] - Freddy Method DJ`
+- **YouTube:** `🎬 [Name] - Freddy Method VJ`
+- **Apple Music:** `[Name] - Freddy Method DJ`
+
+Make a set public, keep the standard title, and anyone can find
+it by searching **Freddy Method DJ** (or **Freddy Method VJ** on
+YouTube) in the service's own search. That is the whole
+discovery mechanism: no registry, no submissions, just public
+playlists carrying the brand in the title.
+
+So go listen to the community's sets, and if your Muse builds
+one you are proud of, publish it under the standard and it joins
+the shelf. A private set is a set nobody can dance to.
+
 ## Related projects
 
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):

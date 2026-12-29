@@ -22,7 +22,11 @@ DJ; YouTube builds are Freddy Method VJ.
 
 ## Build the set
 
-- Title format: `🎬 [Name] - Freddy Method VJ`.
+- Title format: `🎬 [Name] - Freddy Method VJ`. The title is
+  the search key: a public playlist with the standard title is
+  findable by anyone searching "Freddy Method VJ" on YouTube,
+  which is how the community's sets are discovered. Keep the
+  format exact so the search keeps working.
 - Default to a journey arc, same as DJ work: familiar anchor
   opens, phases build, one peak, soft landing. Bookends from one
   anchor artist are a proven shape.
