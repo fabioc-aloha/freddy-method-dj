@@ -70,6 +70,14 @@ profile.
 | [Apple Music DJ](skills/apple-music-dj/SKILL.md) | The mirror: proven sets transferred track by track with exact matching, order preserved, verified per playlist |
 | [YouTube Research](skills/youtube-research/SKILL.md) | Evidence-first research over YouTube: frame an objective, caption-check candidates, mine transcripts, cite timestamps |
 
+One prerequisite worth knowing: the YouTube skills search and
+verify videos through the YouTube Data API v3, which needs your
+own developer API key (free from Google Cloud, 10,000 units a
+day). Your Muse can walk you through getting one, and it stays
+in your secure credential storage. Transcript research needs no
+key. Spotify and Apple Music work through your Muse's
+connectors for those services.
+
 The taste profile template lives at
 [skills/spotify-dj/references/taste-profile-template.md](skills/spotify-dj/references/taste-profile-template.md).
 Your Muse fills it in with you; your filled-in profile is yours

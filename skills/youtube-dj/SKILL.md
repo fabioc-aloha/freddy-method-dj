@@ -34,6 +34,13 @@ DJ; YouTube builds are Freddy Method VJ.
 
 ## Verify every video before it enters the draft
 
+- Searching YouTube and reading video metadata (duration,
+  definition, caption availability) uses the YouTube Data API
+  v3, which needs the owner's own developer API key: free from
+  Google Cloud, 10,000 units a day by default. Transcript tools
+  need no key. Your Muse can walk you through getting one; the
+  key stays in your secure credential storage, never in chat or
+  in a repo.
 - Verify each candidate live (title, channel, duration,
   definition) before listing it. Never list a video you have not
   verified.
