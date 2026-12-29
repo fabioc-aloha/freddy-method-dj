@@ -105,11 +105,13 @@ and never belongs in a public repo.
 
 ## Who is Freddy?
 
-Freddy is a real dog: a small tan and black dog with big ears
-and a huge grin, who turned ten in December 2026 and supervises
-his owner's home office in Charlotte, North Carolina. His owner
-named his Muse after him, so the assistant who built these
-skills, and runs them day to day, is Freddy too.
+Freddy is a real dog: a Pomerat, Pomeranian and Rat Terrier, a
+small tan and black dog with big ears and a huge grin, who
+turned ten in December 2026 and supervises his owner's home
+office in Charlotte, North Carolina. His owner named his Muse
+after him, so the assistant who built these skills, and runs
+them day to day, is Freddy too. In his owner's words: people
+anthropomorphize their Muse; he chose to doggify his.
 
 The method carries the name because the owner declared it his
 favorite DJ in November 2026, ahead of every other way his
